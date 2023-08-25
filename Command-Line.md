@@ -50,7 +50,7 @@ The `silence_check` command takes in the following arguments:
 - `--delta`: Time delta for which the rule will be silenced. Format: 1h, 1d, 1m, 1w (hour, day, minute, week). Example: 3h for 3 hours.
 - `--hash`: Hash of the rule (stored in the database) to silence. See [Database](#database) for more information.
 
-> [!IMPORTANT]
+>❗IMPORTANT\
 > Either `--until` or `--delta` must be specified. If both are specified, `--until` will be used. If neither are specified, an error will be thrown. 
 
 # Analytics
