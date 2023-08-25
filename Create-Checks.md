@@ -1,5 +1,5 @@
 # Your First Check
-The library exposes the `DataCheck` class (defined in `/data_checks/data_check.py`) which you can use to write your checks. Begin by subclassing the `DataCheck` class:
+The library exposes the `DataCheck` class (defined in `data_checks/data_check.py`) which you can use to write your checks. Begin by subclassing the `DataCheck` class:
 ```python
 from data_checks.data_check import DataCheck
 
