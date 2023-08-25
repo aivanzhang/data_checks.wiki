@@ -11,7 +11,7 @@ usage: python -m data_checks.do.run_check [-h] [--parallel] [--schedule SCHEDULE
 ```
 The `run_checks` command takes in the following arguments:
 - `checks`: List of checks to run by class name.
-- `--parallel`: Run checks and nested rules in parallel. Before enabling see [Warning on Fully Parallel Executions](#warning-on-fully-parallel-executions). If not specified, checks will be run sequentially.
+- `--parallel`: Run checks and nested rules in parallel. Before enabling see [[🛑 Warnings]]. If not specified, checks will be run sequentially.
 - `--schedule`: CRON schedule for the checks. If not specified, checks will be run once.
 - `--error_logging`: Log errors to the console. This may duplicate some error logs in the database. If not specified, errors will only be stored in the database.
 - `--alerting`: Send alerts to the specified endpoint. If not specified, no alerts will be sent.
@@ -31,7 +31,7 @@ usage: python -m data_checks [-h] [--only ONLY]
 The `data_checks` command runs all the suites specified in `SUITES_MODULE`. The command can be customized by passing in the following arguments:
 - `--only`: Only run the specified suite. If not specified, all suites will be run.
 - `--exclude`: Exclude the specified suites. If not specified, no suites will be excluded.
-- `--parallel`: Run suites in parallel. This will run each nested check in parallel and each nested rule in parallel. Before enabling see [Warning on Fully Parallel Executions](#warning-on-fully-parallel-executions). If not specified, suites will be run sequentially.
+- `--parallel`: Run suites in parallel. This will run each nested check in parallel and each nested rule in parallel. Before enabling see [[🛑 Warnings]]. If not specified, suites will be run sequentially.
 - `--deploy`: Creates database rows for suites, checks, and rules. Then deploys suites and creates a new rule execution row per execution. If not specified, no database rows will be created and will be run once.
 - `--error_logging`: Log errors to the console. This may duplicate some error logs in the database. If not specified, errors will only be stored in the database.
 
@@ -48,7 +48,7 @@ usage: python -m data_checks.do.silence [-h] [--until UNTIL] [--delta DELTA] [--
 The `silence_check` command takes in the following arguments:
 - `--until`: Date until which the rule will be silenced. Format should be `YYYY-MM-DD:HH:mm:ss`.
 - `--delta`: Time delta for which the rule will be silenced. Format: 1h, 1d, 1m, 1w (hour, day, minute, week). Example: 3h for 3 hours.
-- `--hash`: Hash of the rule (stored in the database) to silence. See [Database](#database) for more information.
+- `--hash`: Hash of the rule (stored in the database) to silence. See [[References]] for more information.
 
 >❗IMPORTANT\
 > Either `--until` or `--delta` must be specified. If both are specified, `--until` will be used. If neither are specified, an error will be thrown. 
