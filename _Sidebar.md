@@ -4,6 +4,7 @@ Documentation
 * [Installation][installation]
 * [Settings][settings]
 * [[Advanced] Create Suites][create_suites]
+* [[Advanced] Create Group Data Suites][create_group_suites]
 * [[Advanced] Cherry Pick Checks' Rules][cherry_pick]
 * [Command Line][command_line]
 * [🏗️ Work in Progress][wip]
@@ -15,6 +16,7 @@ Documentation
 [installation]: https://github.com/SuperiorityComplex/data_checks/wiki/Installation
 [settings]: https://github.com/SuperiorityComplex/data_checks/wiki/Settings
 [create_suites]: https://github.com/SuperiorityComplex/data_checks/wiki/%5BAdvanced%5D-Create-Suites
+[create_group_suites]: https://github.com/SuperiorityComplex/data_checks/wiki/%5BAdvanced%5D-Create-Group-Data-Suites
 [cherry_pick]: https://github.com/SuperiorityComplex/data_checks/wiki/%5BAdvanced%5D-Cherry-Pick-Checks'-Rules
 [command_line]: https://github.com/SuperiorityComplex/data_checks/wiki/Command-Line
 [wip]: https://github.com/SuperiorityComplex/data_checks/wiki/%F0%9F%8F%97%EF%B8%8F-Work-in-Progress
