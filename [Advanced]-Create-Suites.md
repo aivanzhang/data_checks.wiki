@@ -1,4 +1,4 @@
-Checks provide the most basic form of a data check. Suites provide an additional layer of abstraction that allows you to group checks together and run them together on a schedule. Suites also provide additional features like shared datasets. Suites are defined in a similar manner as checks. Begin by subclassing the `DataSuite` class (defined in `data_checks.data_suite`):
+Checks provide the most basic form of a data check. Suites provide an additional layer of abstraction that allows you to group checks together and run them together on a schedule. Suites also provide additional features like shared datasets. Suites are defined in a similar manner as checks. Begin by subclassing the `DataSuite` class (defined in `data_checks/data_suite.py`):
 ```python
 from data_checks.data_suite import DataSuite
 
@@ -102,6 +102,6 @@ class MyFirstDataSuite(DataSuite):
 > The params specified in `checks_overrides` will override the default params specified in the check. If no params are specified in `checks_overrides`, then the default params specified in the check will be used. If no default params and no params in `checks_overrides` are specified, then an error will be thrown. Also note that param values need to have a `__str__` method defined (see [[🛑 Warnings|🛑 Warnings]]).
 
 > 📝 NOTE\
-> The `DataSuite` class is a simplified and beginner friendly subclass of the base `Suite` class (`data_checks.base.suite`). The user can also directly subclass the `Suite` class to create more advanced suites (see [[References]]).
+> The `DataSuite` class is a simplified and beginner friendly subclass of the base `Suite` class (`data_checks/base/suite.py`). The user can also directly subclass the `Suite` class to create more advanced suites (see [[References]]).
 
 :tada: That's it! :tada: You've created your first DataSuite. Now you can run it from the command line (see [[Command Line]]).
