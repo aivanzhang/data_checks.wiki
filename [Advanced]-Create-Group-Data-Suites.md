@@ -87,4 +87,4 @@ class ItemCheck(DataCheck):
         )
     ...
 ```
-See the full example in `/examples/operations/inventory/inventory_suite.py`.
+See the full example in `examples/operations/inventory/inventory_suite.py`.
