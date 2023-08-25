@@ -60,7 +60,7 @@ class MyFirstDataCheck(DataCheck):
 > The example above uses assertions to check the data. You can however use any method you want to check the data. If the rule passes, return nothing. If the rule fails, throw an exception.
 
 > 📝 NOTE\
-> If you have existing check classes, you can still subclass `DataCheck` and use the library in the same manner noted above. Make sure that your class does not accidentally override any of the methods in `Check` (see `/data_checks/base/check.py`) 
+> If you have existing check classes, you can still subclass `DataCheck` and use the library in the same manner noted above. Make sure that your class does not accidentally override any of the methods in `Check` (see `data_checks/base/check.py`) 
 
 > 📝 NOTE\
-> The `DataCheck` class is a simplified and beginner friendly subclass of the base `Check` class (`/data_checks/base/check.py`). The user can also directly subclass the `Check` class to create more advanced checks (see [[References]]).
+> The `DataCheck` class is a simplified and beginner friendly subclass of the base `Check` class (`data_checks/base/check.py`). The user can also directly subclass the `Check` class to create more advanced checks (see [[References]]).
