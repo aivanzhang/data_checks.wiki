@@ -64,10 +64,10 @@ class MyFirstGroupDataSuite(GroupDataSuite):
         ]
 ```
 
->❗IMPORTANT
+>❗IMPORTANT\
 > Note that we are overriding `group_checks` and **NOT** `checks`.
 
->❗IMPORTANT
+>❗IMPORTANT\
 > Note that group name and values need to have a `__str__` method defined (see [[🛑 Warnings]]).
 
 :tada: That's it! :tada: GroupDataSuite can be run in the same manner as DataSuite (see [[Command Line]]). Now you can access the group name and value in your checks:
