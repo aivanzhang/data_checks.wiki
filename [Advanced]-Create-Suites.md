@@ -101,7 +101,7 @@ class MyFirstDataSuite(DataSuite):
 >❗IMPORTANT\
 > The params specified in `checks_overrides` will override the default params specified in the check. If no params are specified in `checks_overrides`, then the default params specified in the check will be used. If no default params and no params in `checks_overrides` are specified, then an error will be thrown. Also note that param values need to have a `__str__` method defined (see [[🛑 Warnings|🛑 Warnings]]).
 
-> 📝NOTE\
+> 📝 NOTE\
 > The `DataSuite` class is a simplified and beginner friendly subclass of the base `Suite` class (`data_checks.base.suite`). The user can also directly subclass the `Suite` class to create more advanced suites (see [[References]]).
 
 :tada: That's it! :tada: You've created your first DataSuite. Now you can run it from the command line (see [[Command Line]]).
