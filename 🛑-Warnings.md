@@ -6,3 +6,5 @@ The library allows you to run checks and suites fully parallel by spinning off p
 1) This can be very resource intensive. Make sure you have enough resources to run the checks and suites in parallel.
 2) Since a database is being used to store suite, check, rule, and execution data, make sure that the database can handle the number of connections (1 per suite, check, and rule).
 3) Ensure that the server running the checks and suites has enough resources to handle the number of processes (1 per suite, check, and rule).
+
+Currently there is no way to specify a maximum number of running processes. This is a feature that is in the works.
