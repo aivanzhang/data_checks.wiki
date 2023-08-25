@@ -3,7 +3,7 @@ Documentation
 * [Features][features]
 * [Installation][installation]
 * [Settings][settings]
-* [[Advanced] Create Checks][create_checks]
+* [Create Checks][create_checks]
 * [[Advanced] Create Suites][create_suites]
 * [[Advanced] Create Group Data Suites][create_group_suites]
 * [[Advanced] Cherry Pick Checks' Rules][cherry_pick]
