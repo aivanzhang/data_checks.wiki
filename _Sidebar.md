@@ -5,7 +5,6 @@ Documentation
 * [Settings][settings]
 * [🏗️ Work in Progress][wip]
 * [🛑 Warnings][warnings]
-* [Settings][settings]
 * [References][references]
 
 [home]: https://github.com/SuperiorityComplex/data_checks/wiki
