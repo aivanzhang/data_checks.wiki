@@ -3,6 +3,7 @@ Documentation
 * [Features][features]
 * [Installation][installation]
 * [Settings][settings]
+* [Command Line][command_line]
 * [🏗️ Work in Progress][wip]
 * [🛑 Warnings][warnings]
 * [References][references]
@@ -10,7 +11,8 @@ Documentation
 [home]: https://github.com/SuperiorityComplex/data_checks/wiki
 [features]: https://github.com/SuperiorityComplex/data_checks/wiki/Features
 [installation]: https://github.com/SuperiorityComplex/data_checks/wiki/Installation
+[settings]: https://github.com/SuperiorityComplex/data_checks/wiki/Settings
+[command_line]: https://github.com/SuperiorityComplex/data_checks/wiki/Command-Line
 [wip]: https://github.com/SuperiorityComplex/data_checks/wiki/%F0%9F%8F%97%EF%B8%8F-Work-in-Progress
 [warnings]: https://github.com/SuperiorityComplex/data_checks/wiki/%F0%9F%9B%91-Warnings
-[settings]: https://github.com/SuperiorityComplex/data_checks/wiki/Settings
 [references]: https://github.com/SuperiorityComplex/data_checks/wiki/References
