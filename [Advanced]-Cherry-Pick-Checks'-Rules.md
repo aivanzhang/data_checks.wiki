@@ -6,12 +6,12 @@ The `defined_rules` method in `DataCheck` allows you to specify which methods ar
 from data_checks.data_check import DataCheck
 
 class MyFirstDataCheck(DataCheck):
-    def my_first_successful_rule(self, data="Hello World"):
+    def rule_my_first_successful_rule(self, data="Hello World"):
         # Call functions to check the data
         assert data == "Hello World"
         # Return nothing if the rule passes
     
-    def my_first_failed_rule(self):
+    def rule_my_first_failed_rule(self):
         # Call functions to check the data
         # Throw an exception if the rule fails
         assert False
@@ -20,15 +20,11 @@ class MyFirstDataCheck(DataCheck):
         # This function will not be run as a rule
         raise Exception("This function should not be run as a rule")
 
-    @classmethod
-    def defined_rules(cls) -> list[str]:
-        return ["my_first_successful_rule", "my_first_failed_rule"]
-
 class MySecondDataCheck(MyFirstDataCheck):
     @classmethod
     def defined_rules(cls) -> list[str]:
         # Only runs my_first_successful_rule
-        return ["my_first_successful_rule"]
+        return ["rule_my_first_successful_rule"]
 
 ```
 
@@ -39,12 +35,12 @@ from data_checks.data_suite import DataSuite
 from data_checks.data_check import DataCheck
 
 class MyFirstDataCheck(DataCheck):
-    def my_first_successful_rule(self, data="Hello World"):
+    def rule_my_first_successful_rule(self, data="Hello World"):
         # Call functions to check the data
         assert data == "Hello World"
         # Return nothing if the rule passes
     
-    def my_first_failed_rule(self):
+    def rule_my_first_failed_rule(self):
         # Call functions to check the data
         # Throw an exception if the rule fails
         assert False
@@ -52,7 +48,7 @@ class MyFirstDataCheck(DataCheck):
 class MyFirstDataSuite(DataSuite):
     @classmethod
     def checks(cls) -> list[type | str | Check]: # or group_checks for GroupDataSuite
-        return [MyFirstDataCheck(excluded_rules=["my_first_failed_rule"])]
+        return [MyFirstDataCheck(excluded_rules=["rule_my_first_failed_rule"])]
 ```
 would exclude `my_first_failed_rule` from the check.
 
@@ -63,12 +59,12 @@ from data_checks.data_suite import DataSuite
 from data_checks.data_check import DataCheck
 
 class MyFirstDataCheck(DataCheck):
-    def my_first_successful_rule(self, data="Hello World"):
+    def rule_my_first_successful_rule(self, data="Hello World"):
         # Call functions to check the data
         assert data == "Hello World"
         # Return nothing if the rule passes
     
-    def my_first_failed_rule(self):
+    def rule_my_first_failed_rule(self):
         # Call functions to check the data
         # Throw an exception if the rule fails
         assert False
@@ -76,6 +72,6 @@ class MyFirstDataCheck(DataCheck):
 class MyFirstDataSuite(DataSuite):
     @classmethod
     def checks(cls) -> list[type | str | Check]: # or group_checks for GroupDataSuite
-        return [MyFirstDataCheck(rules_params={"my_first_failed_rule": {}}, only_run_specified_rules=True)]
+        return [MyFirstDataCheck(rules_params={"rule_my_first_failed_rule": {}}, only_run_specified_rules=True)]
 ```
 would run only `my_first_failed_rule` with no params.
