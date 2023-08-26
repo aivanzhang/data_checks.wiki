@@ -29,17 +29,16 @@ class MyFirstDataCheck(DataCheck):
 
 :tada: That's it! :tada: You've created your first DataCheck. Now you can run it from the command line (see [[Command Line]]).
 
-# Passing Arguments
-The rules above have default arguments. For checks that are run outside of a suite (see [[[Advanced] Create Suites]], either no arguments (excluding `self` or `cls`) or default arguments are required. For checks that are run within a suite, there are no such requirements as arguments can be specified by the suite.
-
->❗IMPORTANT\
-> Your check should be written inside the specified `CHECKS_MODULE` in your settings file. For example, if you set `CHECKS_MODULE = "my_checks"`, then you should write your check in `my_checks/my_first_data_check.py`. Make sure that `CHECK_MODULE` and any nested modules are properly defined as directories (i.e. have an `__init__.py` file).
-
 > 📝 NOTE\
 > The example above uses assertions to check the data. You can however use any method you want to check the data. If the rule passes, return nothing. If the rule fails, throw an exception.
 
-> 📝 NOTE\
-> If you have existing check classes, you can still subclass `DataCheck` and use the library in the same manner noted above. Make sure that your class does not accidentally override any of the methods in `Check` (see `data_checks/base/check.py`) 
+# Passing Arguments
+The rules above have default arguments. For checks that are run outside of a suite (see [[[Advanced] Create Suites]], either no arguments (excluding `self` or `cls`) or default arguments are required. For checks that are run within a suite, there are no such requirements as arguments can be specified by the suite.
 
-> 📝 NOTE\
-> The `DataCheck` class is a simplified and beginner friendly subclass of the base `Check` class (`data_checks/base/check.py`). The user can also directly subclass the `Check` class to create more advanced checks (see [[References]]).
+# Defining Checks in `CHECKS_MODULE`
+Your check should be written inside the specified `CHECKS_MODULE` in your settings file. For example, if you set `CHECKS_MODULE = "my_checks"`, then you should write your check in `my_checks/my_first_data_check.py`. Make sure that `CHECK_MODULE` and any nested modules are properly defined as directories (i.e. have an `__init__.py` file).
+
+# More Advanced Checks
+If you have existing check classes, you can still subclass `DataCheck` and use the library in the same manner noted above. Make sure that your class does not accidentally override any of the methods in `Check` (see `data_checks/base/check.py`) 
+
+The `DataCheck` class is a simplified and beginner friendly subclass of the base `Check` class (`data_checks/base/check.py`). The user can also directly subclass the `Check` class to create more advanced checks (see [[References]]).
