@@ -6,7 +6,7 @@ from data_checks.data_check import DataCheck
 class MyFirstDataCheck(DataCheck):
     pass
 ```
-Then define methods that check the data and will be executed when the check is run. These methods are called rules and should be prefixed with `rule_`. For example:
+Then define methods that check the data and will be executed when the check is run. These methods are called rules and are prefixed with `rule_`. For example:
 
 ```python
 from data_checks.data_check import DataCheck
@@ -38,10 +38,10 @@ class MyFirstDataCheck(DataCheck):
 :tada: That's it! :tada: You've created your first DataCheck. Now you can run it from the command line (see [[Command Line]]).
 
 > 📝 NOTE\
-> The example above uses assertions to check the data. You can however use any method you want to check the data. If the rule passes, return nothing. If the rule fails, throw an exception.
+> The example above uses assertions to check the data. You can however use any method you want to check the data. If a rule should fail, throw an exception. If a rule should pass, return anything.
 
 # Passing Arguments
-The rules above have default arguments. For checks that are run outside of a suite (see [[[Advanced] Create Suites]], either no arguments (excluding `self` or `cls`) or default arguments are required. For checks that are run within a suite, there are no such requirements as arguments can be specified by the suite.
+The rules above have default arguments. For checks that are run outside of a suite (see [[Advanced] Create Suites]]), either no arguments (excluding `self` or `cls`) or default arguments are required. For checks that are run within a suite, there are no such requirements as arguments can be specified by the suite.
 
 # Defining Checks in `CHECKS_MODULE`
 Your check should be written inside the specified `CHECKS_MODULE` in your settings file. For example, if you set `CHECKS_MODULE = "my_checks"`, then you should write your check in `my_checks/my_first_data_check.py`. Make sure that `CHECK_MODULE` and any nested modules are properly defined as directories (i.e. have an `__init__.py` file).

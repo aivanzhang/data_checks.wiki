@@ -4,7 +4,13 @@ Documentation
 * [Installation][installation]
 * [Settings][settings]
 * [Create Checks][create_checks]
+    * [Your First Check][first_check]
+    * [Passing Arguments][passing_args]
+    * [Defining Checks in `CHECKS_MODULE`][defining_checks]
+    * [More Advanced Checks][more_advanced_checks]
 * [Suite and Check Configurations][suite_check_configs]
+    * [Suite Configuration][suite_configs]
+    * [Check Configuration][suite_configs]
 * [[Advanced] Create Suites][create_suites]
 * [[Advanced] Create Group Data Suites][create_group_suites]
 * [[Advanced] Cherry Pick Checks' Rules][cherry_pick]
@@ -26,3 +32,9 @@ Documentation
 [wip]: https://github.com/SuperiorityComplex/data_checks/wiki/%F0%9F%8F%97%EF%B8%8F-Work-in-Progress
 [warnings]: https://github.com/SuperiorityComplex/data_checks/wiki/%F0%9F%9B%91-Warnings
 [references]: https://github.com/SuperiorityComplex/data_checks/wiki/References
+[first_check]: https://github.com/SuperiorityComplex/data_checks/wiki/Create-Checks#your-first-check
+[passing_args]: https://github.com/SuperiorityComplex/data_checks/wiki/Create-Checks#passing-arguments
+[defining_checks]: https://github.com/SuperiorityComplex/data_checks/wiki/Create-Checks#defining-checks-in-checks_module
+[more_advanced_checks]: https://github.com/SuperiorityComplex/data_checks/wiki/Create-Checks#more-advanced-checks
+[suite_configs]: https://github.com/SuperiorityComplex/data_checks/wiki/Suite-and-Check-Configuration#suite-configuration
+[check_configs]: https://github.com/SuperiorityComplex/data_checks/wiki/Suite-and-Check-Configuration#check-configuration
