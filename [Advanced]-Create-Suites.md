@@ -9,6 +9,7 @@ Then override the required class methods:
 ```python
 from data_checks.data_suite import DataSuite
 from data_checks.dataset import Dataset
+from my_checks import MySecondDataCheck
 
 class MyFirstDataSuite(DataSuite):
     @classmethod
@@ -80,7 +81,8 @@ class MyFirstDataSuite(DataSuite):
         of the class, the suite will use the instance as is.
         """
         return [
-            "MyFirstDataCheck"
+            "MyFirstDataCheck",
+            MySecondDataCheck(content="Hello") # Within this check, `self.content` will be defined to be "Hello"
         ]
 ```
 :tada: That's it! :tada: You've created your first DataSuite. Now you can run it from the command line (see [[Command Line]]).
