@@ -66,7 +66,7 @@ class MyFirstDataSuite(DataSuite):
         """
         return {
             "MyFirstDataCheck": {
-                "my_first_successful_rule": {
+                "rule_my_first_successful_rule": {
                     "data": "Hello World from Suite"
                 }
             }
