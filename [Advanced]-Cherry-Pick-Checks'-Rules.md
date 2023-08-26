@@ -1,6 +1,23 @@
-Suppose you want to run only a subset of a check's rules. There are three ways this can be done. 
+Suppose you want to run only a subset of a check's rules. There are four ways this can be done. 
 
-# 1) Override the `defined_rules` method<a id='override_defined_rules'></a>
+# 1) Remove the `rule_` prefix
+For functions that you don't want to run as rules, you can simply remove the prefix. For example:
+```python
+from data_checks.data_check import DataCheck
+
+class MyFirstDataCheck(DataCheck):
+    def rule_my_first_successful_rule(self, data="Hello World"):
+        # Call functions to check the data
+        assert data == "Hello World"
+        # Return nothing if the rule passes
+    
+    def my_first_failed_rule(self):
+        # Call functions to check the data
+        # Throw an exception if the rule fails
+        print("This rule does not run")
+```
+
+# 2) Override the `defined_rules` method
 The `defined_rules` method in `DataCheck` allows you to specify which methods are rules. For example:
 ```python
 from data_checks.data_check import DataCheck
@@ -28,7 +45,7 @@ class MySecondDataCheck(MyFirstDataCheck):
 
 ```
 
-# 2) Use `DataCheck(excluded_rules=[...])` (Suite Only)<a id='define_excluded_rules'></a>
+# 3) Use `DataCheck(excluded_rules=[...])` (Suite Only)
 For checks defined within a suite, you can specify which rules to exclude from the check with the `excluded_rules` parameter. For example:
 ```python
 from data_checks.data_suite import DataSuite
@@ -52,7 +69,7 @@ class MyFirstDataSuite(DataSuite):
 ```
 would exclude `my_first_failed_rule` from the check.
 
-# 3) Use `DataCheck(rules_params={...}, only_run_specified_rules=True)` (Suite Only)<a id='only_specified_flag'></a>
+# 4) Use `DataCheck(rules_params={...}, only_run_specified_rules=True)` (Suite Only)
 For checks defined within a suite, you can specify which rules to run and their params with the `rules_params` parameter. Then utilize the `only_run_specified_rules` flag to run only those rules. For example:
 ```python
 from data_checks.data_suite import DataSuite
