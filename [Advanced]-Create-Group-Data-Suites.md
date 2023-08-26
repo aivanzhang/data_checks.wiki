@@ -76,7 +76,7 @@ from data_checks.data_check import DataCheck
 
 class ItemCheck(DataCheck):
     ...
-    def discount_limit(self):
+    def rule_discount_limit(self):
         item: Item = self.group["value"]
         assert_that(
             item.discount,
