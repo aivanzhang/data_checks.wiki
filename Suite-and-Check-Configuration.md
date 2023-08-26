@@ -22,6 +22,8 @@ class MyFirstDataCheck(DataCheck):
     @classmethod
     def check_config(cls) -> dict:
         return {
+            "param1": value1,
+            "param2": value2,
             "rules_config": { # Configuration for each rule. If not provided, rule config will be empty dictionary.
                 "rule_1": {
                     "silenced_until": "2021-08-22 00:00:00.359828-00", # "%Y-%m-%d %H:%M:%S.%f%z" formatted date or datetime until which the rule will be silenced. If not provided, rule will not be silenced.
@@ -33,4 +35,4 @@ class MyFirstDataCheck(DataCheck):
             }
         }
 ```
-These configurations are stored in the database. The above `check_config` method stores the entire dictionary as the config for the check and the specific configs under `rules_config` as the configuration for each rule. This can be useful for defining additional features for your checks and rules.
+These configurations are stored in the database. The above `check_config` method stores the entire dictionary as the config for the check (excluding `rules_config`) and the specific configs under `rules_config` as the configuration for each rule. This can be useful for defining additional features for your checks and rules.
