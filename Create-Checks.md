@@ -18,6 +18,7 @@ class MyFirstDataCheck(DataCheck):
         """
         super().setup() # DON'T FORGET TO CALL SUPER
         self.content = "Apple"
+
     def rule_my_first_successful_rule(self, data="Hello World"):
         # Call functions to check the data
         assert data == "Hello World"
