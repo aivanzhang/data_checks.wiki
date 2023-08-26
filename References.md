@@ -65,7 +65,7 @@ Stores data related to rules.
 - `name`: Name of the rule.
 - `hash`: Hash of the rule. In the following format:
 ```
-suite:SUITE_NAME::check:CHECK_NAME::group:{name: GROUP_NAME, value: GROUP_VALUE}::rule:RULE_NAME::params:{args: [ARG1, ARG2, ...], kwargs: {key1: value1, key2: value2, ...}}
+suite:SUITE_NAME::check:CHECK_NAME-group_element::rule:RULE_NAME::params:{args: [ARG1, ARG2, ...], kwargs: {key1: value1, key2: value2, ...}}
 ```
 - `severity`: Severity of the rule.
 - `code`: Code of the rule.
