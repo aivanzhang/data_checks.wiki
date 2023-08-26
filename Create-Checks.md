@@ -12,9 +12,16 @@ Then define methods that check the data and will be executed when the check is r
 from data_checks.data_check import DataCheck
 
 class MyFirstDataCheck(DataCheck):
+    def setup(self):
+        """
+        Setup the check
+        """
+        super().setup() # DON'T FORGET TO CALL SUPER
+        self.content = "Apple"
     def rule_my_first_successful_rule(self, data="Hello World"):
         # Call functions to check the data
         assert data == "Hello World"
+        assert self.content == "Apple"
         # Return nothing if the rule passes
     
     def rule_my_first_failed_rule(self):
