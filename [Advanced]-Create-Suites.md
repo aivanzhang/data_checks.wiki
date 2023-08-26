@@ -12,18 +12,6 @@ from data_checks.dataset import Dataset
 
 class MyFirstDataSuite(DataSuite):
     @classmethod
-    def dataset(cls) -> Dataset | None:
-        """
-        Define a dataset by passing in a dictionary of keys and values. 
-        This will be generated once per suite run and passed to all the
-        specified checks. Checks can then access the dataset by calling
-        `self.dataset()` or `cls.dataset()`.
-        """
-        return Dataset({
-            "my_first_dataset": "SELECT * FROM my_first_table"
-        })
-
-    @classmethod
     def checks_overrides(cls) -> dict | None:
         """
         Override the parameters of Checks' rules. Dictionary should 
@@ -95,13 +83,13 @@ class MyFirstDataSuite(DataSuite):
             "MyFirstDataCheck"
         ]
 ```
->❗IMPORTANT\
-> Your suite should be written inside the specified `SUITES_MODULE` in your settings file. For example, if you set `SUITES_MODULE = "my_suites"`, then you should write your check in `my_suites/my_first_data_suite.py`. Make sure that `SUITES_MODULE` and any nested modules are properly defined as directories (i.e. have an `__init__.py` file).
-
->❗IMPORTANT\
-> The params specified in `checks_overrides` will override the default params specified in the check. If no params are specified in `checks_overrides`, then the default params specified in the check will be used. If no default params and no params in `checks_overrides` are specified, then an error will be thrown. Also note that param values need to have a `__str__` method defined (see [[🛑 Warnings|🛑 Warnings]]).
-
-> 📝 NOTE\
-> The `DataSuite` class is a simplified and beginner friendly subclass of the base `Suite` class (`data_checks/base/suite.py`). The user can also directly subclass the `Suite` class to create more advanced suites (see [[References]]).
-
 :tada: That's it! :tada: You've created your first DataSuite. Now you can run it from the command line (see [[Command Line]]).
+
+# Define Suites in `SUITES_MODULE`
+Your suite should be written inside the specified `SUITES_MODULE` in your settings file. For example, if you set `SUITES_MODULE = "my_suites"`, then you should write your check in `my_suites/my_first_data_suite.py`. Make sure that `SUITES_MODULE` and any nested modules are properly defined as directories (i.e. have an `__init__.py` file).
+
+# Parameters in `checks_overrides`
+The params specified in `checks_overrides` will override the default params specified in the check. If no params are specified in `checks_overrides`, then the default params specified in the check will be used. If no default params and no params in `checks_overrides` are specified, then an error will be thrown. Also note that param values need to have a `__str__` method defined (see [[🛑 Warnings|🛑 Warnings]]).
+
+# More Advanced Suites
+The `DataSuite` class is a simplified and beginner friendly subclass of the base `Suite` class (`data_checks/base/suite.py`). The user can also directly subclass the `Suite` class to create more advanced suites (see [[References]]).
