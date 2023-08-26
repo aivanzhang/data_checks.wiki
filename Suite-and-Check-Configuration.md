@@ -1,6 +1,6 @@
 Additional features can be defined through the use of configurations for suites, checks, and rules in their respective configuration class methods (`check_config` and `suite_config`). There are currently two built-in features. Suites have a `schedule` field that creates the CRON schedule. Check configurations can define a `silenced_until` per rule that silences a rule until that point. **Make sure that the values for these configuration options are valid (see below).**
 
-### Suite Configuration
+# Suite Configuration
 The following suite configuration options are used by the system:
 ```python
 from data_checks.data_suite import DataSuite
@@ -13,7 +13,7 @@ class MyFirstDataSuite(DataSuite):
         }
 ```
 
-### Check Configuration
+# Check Configuration
 The following suite configuration options are used by the system:
 ```python
 from data_checks.data_check import DataCheck
@@ -33,3 +33,4 @@ class MyFirstDataCheck(DataCheck):
             }
         }
 ```
+These configurations are stored in the database. The above `check_config` method stores the entire dictionary as the config for the check and the specific configs under `rules_config` as the configuration for each rule. This can be useful for defining additional features for your checks and rules.
