@@ -74,4 +74,4 @@ class MyFirstDataSuite(DataSuite):
     def checks(cls) -> list[type | str | Check]: # or group_checks for GroupDataSuite
         return [MyFirstDataCheck(rules_params={"rule_my_first_failed_rule": {}}, only_run_specified_rules=True)]
 ```
-would run only `my_first_failed_rule` with no params.
+would run only `rule_my_first_failed_rule` with no params.
