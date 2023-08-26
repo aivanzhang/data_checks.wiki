@@ -14,7 +14,7 @@ from data_checks.data_check import DataCheck
 class MyFirstDataCheck(DataCheck):
     def setup(self):
         """
-        Setup the check
+        Setup the check. Use this to load data, initialize models, etc.
         """
         super().setup() # DON'T FORGET TO CALL SUPER
         self.content = "Apple"
