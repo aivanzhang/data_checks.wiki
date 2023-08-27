@@ -1,5 +1,5 @@
 # Data Check
-The library exposes the `DataCheck` class (defined in `data_checks/data_check.py`) which you can use to write your checks. Begin by subclassing the `DataCheck` class:
+The library exposes the `DataCheck` class (defined in `data_checks/classes/data_check.py`) which you can use to write your checks. Begin by subclassing the `DataCheck` class:
 ```python
 from data_checks.classes.data_check import DataCheck
 
@@ -71,11 +71,11 @@ class MyFirstDataCheck(DataCheck):
 * `check_config(cls) -> dict`: This method returns a dictionary of configurations for the check. These configuration options are stored in the database and can be used to define additional features for your checks. For instance you may use a description field to describe the check. Note that the `rules_config` are not stored with checks but instead with each respective rule (i.e. `rule_1` configuration options are stored in the Rules database table). For each rule, you can define a `silenced_until` field that silences the rule until that point.
 
 # Defining Checks in `CHECKS_MODULE`
-Your check should be written inside the specified `CHECKS_MODULE` in your settings file. For example, if you set `CHECKS_MODULE = "my_checks"`, then you should write your check in `my_checks/my_first_data_check.py`. Make sure that `CHECK_MODULE` and any nested modules are properly defined as directories (i.e. have an `__init__.py` file). Doing this allows the library to automatically find and run checks.
+Your check should be written inside the specified `CHECKS_MODULE` in your settings file. For example, if you set `CHECKS_MODULE = "my_checks"`, then you should write your check in `my_checks/my_first_data_check.py`. Make sure that `CHECKS_MODULE` and any nested modules are properly defined as directories (i.e. have an `__init__.py` file). Doing this allows the library to automatically find and run checks.
 
 
 # Instantiating and Running Checks
-DataCheck is a subclass of Check which defines additional methods as well as instance variables that can are used to instantiate and run checks. The `DataCheck` class exposes the following instance variables:
+DataCheck also defines additional methods as well as instance variables that can are used to instantiate and run checks. The `DataCheck` class exposes the following instance variables:
 * `name`: The name of the check. This is used to identify the check in the database. If not provided, the name of the class is used.
 * `rules_params`: A dictionary of parameters for each rule. The keys are the names of the rules and the values are the parameters to be passed to that rule. If a rule does not have any required parameters or has default parameters values that work, you can omit it from the dictionary. If a rule has parameters, you must provide them in the dictionary. If a rule has parameters but you do not provide them, an exception will be thrown. If a rule does not have parameters and you provide them, an exception will be thrown. Assume you have the following rule:
     ```python

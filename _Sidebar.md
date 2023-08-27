@@ -13,16 +13,15 @@ Documentation
     * [Instantiating and Running Checks][instantiating_and_running_checks]
     * [Rules With Arguments][rules_with_arguments]
     * [More Advanced Checks][more_advanced_checks]
-    
-<!-- * [Create Checks][create_checks]
-    * [Your First Check][first_check]
-    * [Passing Arguments][passing_args]
-    * [Defining Checks in `CHECKS_MODULE`][defining_checks]
-    * [More Advanced Checks][more_advanced_checks]
+* [[Advanced] Suites][suites]
+    * [Data Suite][data_suite]
+    * [Defining Suites in `SUITES_MODULE`][defining_suites]
+    * [Instantiating and Running Suites][instantiating_and_running_suites]
+    * [More Advanced Suites][more_advanced_suites] 
+<!-- 
 * [Suite and Check Configurations][suite_check_configs]
     * [Suite Configuration][suite_configs]
     * [Check Configuration][suite_configs]
-* [[Advanced] Create Suites][create_suites]
 * [[Advanced] Create Group Data Suites][create_group_suites]
 * [[Advanced] Cherry Pick Checks' Rules][cherry_pick]
 * [Command Line][command_line]
@@ -44,6 +43,11 @@ Documentation
 [instantiating_and_running_checks]: https://github.com/SuperiorityComplex/data_checks/wiki/Checks#instantiating-and-running-checks
 [rules_with_arguments]: https://github.com/SuperiorityComplex/data_checks/wiki/Checks#rules-with-arguments
 [more_advanced_checks]: https://github.com/SuperiorityComplex/data_checks/wiki/Checks#more-advanced-checks
+[suites]: https://github.com/SuperiorityComplex/data_checks/wiki/%5BAdvanced%5D-Suites
+[data_suite]: https://github.com/SuperiorityComplex/data_checks/wiki/%5BAdvanced%5D-Suites#data-suite
+[defining_suites]: https://github.com/SuperiorityComplex/data_checks/wiki/%5BAdvanced%5D-Suites#defining-suites-in-suites_module
+[instantiating_and_running_checks]: https://github.com/SuperiorityComplex/data_checks/wiki/%5BAdvanced%5D-Suites#instantiating-and-running-suites
+[more_advanced_checks]: https://github.com/SuperiorityComplex/data_checks/wiki/%5BAdvanced%5D-Suites#more-advanced-suites
 <!-- 
 [suite_check_configs]: https://github.com/SuperiorityComplex/data_checks/wiki/Suite-and-Check-Configuration
 [create_suites]: https://github.com/SuperiorityComplex/data_checks/wiki/%5BAdvanced%5D-Create-Suites
