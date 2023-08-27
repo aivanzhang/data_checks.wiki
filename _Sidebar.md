@@ -2,7 +2,9 @@ Documentation
 * [Home][home]
 * [Features][features]
 * [Installation][installation]
-* [Settings][settings]
+* [Quickstart][quickstart]
+* [Project Configuration][proj_config]
+    * [Settings][proj_config_settings]
 * [Create Checks][create_checks]
     * [Your First Check][first_check]
     * [Passing Arguments][passing_args]
@@ -22,7 +24,10 @@ Documentation
 [home]: https://github.com/SuperiorityComplex/data_checks/wiki
 [features]: https://github.com/SuperiorityComplex/data_checks/wiki/Features
 [installation]: https://github.com/SuperiorityComplex/data_checks/wiki/Installation
-[settings]: https://github.com/SuperiorityComplex/data_checks/wiki/Settings
+[quickstart]: https://github.com/SuperiorityComplex/data_checks/wiki/Quickstart
+[proj_config]: https://github.com/SuperiorityComplex/data_checks/wiki/Project-Configuration
+[proj_config_settings]: https://github.com/SuperiorityComplex/data_checks/wiki/Project-Configuration#Settings
+
 [create_checks]: https://github.com/SuperiorityComplex/data_checks/wiki/Create-Checks
 [suite_check_configs]: https://github.com/SuperiorityComplex/data_checks/wiki/Suite-and-Check-Configuration
 [create_suites]: https://github.com/SuperiorityComplex/data_checks/wiki/%5BAdvanced%5D-Create-Suites
