@@ -7,7 +7,7 @@ Suppose you want to run the same check over many different objects. For example 
 However both methods are tedious and inefficient. A `GroupDataSuite` allows you to easily define a group of items and then run the same checks on each item in the group. Begin by subclassing the `GroupDataSuite` class:
 
 ```python
-from data_checks.group_data_suite import GroupDataSuite
+from data_checks.classes.group_data_suite import GroupDataSuite
 
 class MyFirstGroupDataSuite(GroupDataSuite):
     pass
