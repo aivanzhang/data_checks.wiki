@@ -7,7 +7,14 @@ Documentation
     * [Settings][proj_config_settings]
     * [Data Check Registry][proj_config_check_registry]
     * [Data Suite Registry][proj_config_suite_registry]
-* [Create Checks][create_checks]
+* [Checks][checks]
+    * [Data Check][data_check]
+    * [Defining Checks in `CHECKS_MODULE`][defining_checks]
+    * [Instantiating and Running Checks][instantiating_and_running_checks]
+    * [Rules With Arguments][rules_with_arguments]
+    * [More Advanced Checks][more_advanced_checks]
+    
+<!-- * [Create Checks][create_checks]
     * [Your First Check][first_check]
     * [Passing Arguments][passing_args]
     * [Defining Checks in `CHECKS_MODULE`][defining_checks]
@@ -21,7 +28,7 @@ Documentation
 * [Command Line][command_line]
 * [🏗️ Work in Progress][wip]
 * [🛑 Warnings][warnings]
-* [References][references]
+* [References][references] -->
 
 [home]: https://github.com/SuperiorityComplex/data_checks/wiki
 [features]: https://github.com/SuperiorityComplex/data_checks/wiki/Features
@@ -31,7 +38,13 @@ Documentation
 [proj_config_settings]: https://github.com/SuperiorityComplex/data_checks/wiki/Project-Configuration#Settings
 [proj_config_check_registry]: https://github.com/SuperiorityComplex/data_checks/wiki/Project-Configuration#data-check-registry
 [proj_config_suite_registry]: https://github.com/SuperiorityComplex/data_checks/wiki/Project-Configuration#data-suite-registry
-[create_checks]: https://github.com/SuperiorityComplex/data_checks/wiki/Create-Checks
+[checks]: https://github.com/SuperiorityComplex/data_checks/wiki/Checks
+[data_check]: https://github.com/SuperiorityComplex/data_checks/wiki/Checks#data-check
+[defining_checks]: https://github.com/SuperiorityComplex/data_checks/wiki/Checks#defining-checks-in-checks_module
+[instantiating_and_running_checks]: https://github.com/SuperiorityComplex/data_checks/wiki/Checks#instantiating-and-running-checks
+[rules_with_arguments]: https://github.com/SuperiorityComplex/data_checks/wiki/Checks#rules-with-arguments
+[more_advanced_checks]: https://github.com/SuperiorityComplex/data_checks/wiki/Checks#more-advanced-checks
+<!-- 
 [suite_check_configs]: https://github.com/SuperiorityComplex/data_checks/wiki/Suite-and-Check-Configuration
 [create_suites]: https://github.com/SuperiorityComplex/data_checks/wiki/%5BAdvanced%5D-Create-Suites
 [create_group_suites]: https://github.com/SuperiorityComplex/data_checks/wiki/%5BAdvanced%5D-Create-Group-Data-Suites
@@ -45,4 +58,4 @@ Documentation
 [defining_checks]: https://github.com/SuperiorityComplex/data_checks/wiki/Create-Checks#defining-checks-in-checks_module
 [more_advanced_checks]: https://github.com/SuperiorityComplex/data_checks/wiki/Create-Checks#more-advanced-checks
 [suite_configs]: https://github.com/SuperiorityComplex/data_checks/wiki/Suite-and-Check-Configuration#suite-configuration
-[check_configs]: https://github.com/SuperiorityComplex/data_checks/wiki/Suite-and-Check-Configuration#check-configuration
+[check_configs]: https://github.com/SuperiorityComplex/data_checks/wiki/Suite-and-Check-Configuration#check-configuration -->
