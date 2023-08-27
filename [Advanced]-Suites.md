@@ -54,7 +54,7 @@ class MyFirstDataSuite(DataSuite):
 
 In the above example we define several methods:
 * `checks(cls) -> dict | None`: Defines the checks to be run by the suite. Checks can be specified by passing in the class, the class name, or an instance of the class. If the check is specified by the class or class name, the suite will instantiate the check. If the check is specified by an instance of the class, the suite will use the instance as is. This last option is useful if you want to pass custom instance fields that the check will use.
-* `checks_overrides(cls) -> dict | None`: Override the parameters of Checks' rules (if desired/required). Returns a dictionary where the key is the name of the check and the value in the same format of `rules_params` (see [[Instantiating and Running Checks]]).
+* `checks_overrides(cls) -> dict | None`: Override the parameters of Checks' rules (if desired/required). Returns a dictionary where the key is the name of the check and the value in the same format of `rules_params` (see [Instantiating and Running Checks](https://github.com/SuperiorityComplex/data_checks/wiki/Checks#instantiating-and-running-checks)).
 * `suite_config(cls) -> dict`: Define the suite's configuration. This will be stored in the database. You can attach any configuration option as long as it is JSON serializable. Like checks, you can also define additional features for your suite. For example you may want to define a description for the suite. This library provides one built-in feature `schedule` which allows you to schedule the suite to run at a specific time based on the provided cron expression. For example, the above suite will run every minute.
 
 # Defining Suites in `SUITES_MODULE`
