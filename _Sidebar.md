@@ -46,7 +46,7 @@ Documentation
 [suites]: https://github.com/SuperiorityComplex/data_checks/wiki/%5BAdvanced%5D-Suites
 [data_suite]: https://github.com/SuperiorityComplex/data_checks/wiki/%5BAdvanced%5D-Suites#data-suite
 [defining_suites]: https://github.com/SuperiorityComplex/data_checks/wiki/%5BAdvanced%5D-Suites#defining-suites-in-suites_module
-[instantiating_and_running_suites]: https://github.com/SuperiorityComplex/data_suites/wiki/%5BAdvanced%5D-Suites#instantiating-and-running-suites
+[instantiating_and_running_suites]: https://github.com/SuperiorityComplex/data_checks/wiki/%5BAdvanced%5D-Suites#instantiating-and-running-suites
 [more_advanced_suites]: https://github.com/SuperiorityComplex/data_checks/wiki/%5BAdvanced%5D-Suites#more-advanced-suites
 <!-- 
 [suite_check_configs]: https://github.com/SuperiorityComplex/data_checks/wiki/Suite-and-Check-Configuration
