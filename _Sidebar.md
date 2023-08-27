@@ -19,16 +19,16 @@ Documentation
     * [Instantiating and Running Suites][instantiating_and_running_suites]
     * [More Advanced Suites][more_advanced_suites] 
 * [[Advanced] Group Data Suites][group_data_suites]
-
-<!-- 
-* [Suite and Check Configurations][suite_check_configs]
-    * [Suite Configuration][suite_configs]
-    * [Check Configuration][suite_configs]
-* [[Advanced] Create Group Data Suites][create_group_suites]
-* [Command Line][command_line]
+* [Database][database]
+    * [Suite Table][suite_table]
+    * [Check Table][check_table]
+    * [Rule Table][rule_table]
+    * [Rule Execution Table][rule_execution_table]
+    * [Querying the Database][querying_the_database]
+* [Command Line][command_line] 
 * [🏗️ Work in Progress][wip]
 * [🛑 Warnings][warnings]
-* [References][references] -->
+* [References][references]
 
 [home]: https://github.com/SuperiorityComplex/data_checks/wiki
 [features]: https://github.com/SuperiorityComplex/data_checks/wiki/Features
@@ -50,17 +50,13 @@ Documentation
 [instantiating_and_running_suites]: https://github.com/SuperiorityComplex/data_checks/wiki/%5BAdvanced%5D-Suites#instantiating-and-running-suites
 [more_advanced_suites]: https://github.com/SuperiorityComplex/data_checks/wiki/%5BAdvanced%5D-Suites#more-advanced-suites
 [group_data_suites]: https://github.com/SuperiorityComplex/data_checks/wiki/%5BAdvanced%5D-Group-Data-Suites
-<!-- 
-[suite_check_configs]: https://github.com/SuperiorityComplex/data_checks/wiki/Suite-and-Check-Configuration
-[create_suites]: https://github.com/SuperiorityComplex/data_checks/wiki/%5BAdvanced%5D-Create-Suites
-[create_group_suites]: https://github.com/SuperiorityComplex/data_checks/wiki/%5BAdvanced%5D-Create-Group-Data-Suites
+[database]: https://github.com/SuperiorityComplex/data_checks/wiki/Database
+[suite_table]: https://github.com/SuperiorityComplex/data_checks/wiki/Database#suite-table
+[check_table]: https://github.com/SuperiorityComplex/data_checks/wiki/Database#check-table
+[rule_table]: https://github.com/SuperiorityComplex/data_checks/wiki/Database#rule-table
+[rule_execution_table]: https://github.com/SuperiorityComplex/data_checks/wiki/Database#rule-execution-table
+[querying_the_database]: https://github.com/SuperiorityComplex/data_checks/wiki/Database#querying-the-database
 [command_line]: https://github.com/SuperiorityComplex/data_checks/wiki/Command-Line
 [wip]: https://github.com/SuperiorityComplex/data_checks/wiki/%F0%9F%8F%97%EF%B8%8F-Work-in-Progress
 [warnings]: https://github.com/SuperiorityComplex/data_checks/wiki/%F0%9F%9B%91-Warnings
 [references]: https://github.com/SuperiorityComplex/data_checks/wiki/References
-[first_check]: https://github.com/SuperiorityComplex/data_checks/wiki/Create-Checks#your-first-check
-[passing_args]: https://github.com/SuperiorityComplex/data_checks/wiki/Create-Checks#passing-arguments
-[defining_checks]: https://github.com/SuperiorityComplex/data_checks/wiki/Create-Checks#defining-checks-in-checks_module
-[more_advanced_checks]: https://github.com/SuperiorityComplex/data_checks/wiki/Create-Checks#more-advanced-checks
-[suite_configs]: https://github.com/SuperiorityComplex/data_checks/wiki/Suite-and-Check-Configuration#suite-configuration
-[check_configs]: https://github.com/SuperiorityComplex/data_checks/wiki/Suite-and-Check-Configuration#check-configuration -->
