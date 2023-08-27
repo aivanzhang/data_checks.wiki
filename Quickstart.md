@@ -86,4 +86,4 @@ Output:
 		rule_my_first_failed_rule took 9.5367431640625e-07 seconds
 ```
 
-:tada: Congrats! :tada: You've created and executed your first data check! See the [documentation](https://github.com/SuperiorityComplex/data_checks/wiki) for more information on how writing more advanced checks, suites, and other features like scheduling and alerting.
+:tada: Congrats! :tada: You've created and executed your first data check! See the [documentation](https://github.com/SuperiorityComplex/data_checks/wiki) for more information on how to write more advanced checks, suites, and other features like scheduling and alerting.
