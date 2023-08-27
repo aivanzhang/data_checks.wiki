@@ -34,7 +34,7 @@ class MyFirstDataSuite(DataSuite):
         Like checks, you can also define additional features for your suite.
         """
         return {
-            "schedule": "* * * * *",
+            "schedule": "* * * * *",  # CRON schedule for the suite. If not provided, the default schedule (DEFAULT_SCHEDULE in the settings file) is used. If that is not provided, an error will be thrown.
         }
 
     @classmethod

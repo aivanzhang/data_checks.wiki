@@ -23,7 +23,6 @@ Documentation
     * [Suite Configuration][suite_configs]
     * [Check Configuration][suite_configs]
 * [[Advanced] Create Group Data Suites][create_group_suites]
-* [[Advanced] Cherry Pick Checks' Rules][cherry_pick]
 * [Command Line][command_line]
 * [🏗️ Work in Progress][wip]
 * [🛑 Warnings][warnings]
@@ -52,7 +51,6 @@ Documentation
 [suite_check_configs]: https://github.com/SuperiorityComplex/data_checks/wiki/Suite-and-Check-Configuration
 [create_suites]: https://github.com/SuperiorityComplex/data_checks/wiki/%5BAdvanced%5D-Create-Suites
 [create_group_suites]: https://github.com/SuperiorityComplex/data_checks/wiki/%5BAdvanced%5D-Create-Group-Data-Suites
-[cherry_pick]: https://github.com/SuperiorityComplex/data_checks/wiki/%5BAdvanced%5D-Cherry-Pick-Checks'-Rules
 [command_line]: https://github.com/SuperiorityComplex/data_checks/wiki/Command-Line
 [wip]: https://github.com/SuperiorityComplex/data_checks/wiki/%F0%9F%8F%97%EF%B8%8F-Work-in-Progress
 [warnings]: https://github.com/SuperiorityComplex/data_checks/wiki/%F0%9F%9B%91-Warnings
