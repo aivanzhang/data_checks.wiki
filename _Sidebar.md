@@ -18,6 +18,8 @@ Documentation
     * [Defining Suites in `SUITES_MODULE`][defining_suites]
     * [Instantiating and Running Suites][instantiating_and_running_suites]
     * [More Advanced Suites][more_advanced_suites] 
+* [[Advanced] Group Data Suites][group_data_suites]
+
 <!-- 
 * [Suite and Check Configurations][suite_check_configs]
     * [Suite Configuration][suite_configs]
@@ -47,6 +49,7 @@ Documentation
 [defining_suites]: https://github.com/SuperiorityComplex/data_checks/wiki/%5BAdvanced%5D-Suites#defining-suites-in-suites_module
 [instantiating_and_running_suites]: https://github.com/SuperiorityComplex/data_checks/wiki/%5BAdvanced%5D-Suites#instantiating-and-running-suites
 [more_advanced_suites]: https://github.com/SuperiorityComplex/data_checks/wiki/%5BAdvanced%5D-Suites#more-advanced-suites
+[group_data_suites]: https://github.com/SuperiorityComplex/data_checks/wiki/%5BAdvanced%5D-Group-Data-Suites
 <!-- 
 [suite_check_configs]: https://github.com/SuperiorityComplex/data_checks/wiki/Suite-and-Check-Configuration
 [create_suites]: https://github.com/SuperiorityComplex/data_checks/wiki/%5BAdvanced%5D-Create-Suites
