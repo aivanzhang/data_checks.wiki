@@ -4,7 +4,7 @@ After defining your suites and/or checks, you can run them as well as other acti
 To run checks, use the `data_checks.do.run_check` command:
 ```bash
 usage: python -m data_checks.do.run_check [-h] [--parallel] [--schedule SCHEDULE] 
-                                          [--error_logging]
+                                          [--disable_exception_logging]
                                           [--alerting]
                                           {CheckClass1}
                                           [{CheckClass1,CheckClass2, ...} ...]
@@ -13,12 +13,12 @@ The `run_checks` command takes in the following arguments:
 - `checks`: List of checks to run by class name.
 - `--parallel`: Run checks and nested rules in parallel. Before enabling see [[🛑 Warnings]]. If not specified, checks will be run sequentially.
 - `--schedule`: CRON schedule for the checks. If not specified, checks will be run once.
-- `--error_logging`: Log errors to the console. This may duplicate some error logs in the database. If not specified, errors will only be stored in the database.
+- `--disable_exception_logging`: Disable exception logs to the console. Set this flag if you see superfluous logs.
 - `--alerting`: Send alerts to the specified endpoint. If not specified, no alerts will be sent.
 
-For example to run `MyFirstDataCheck` in parallel every minute, log errors to the console, and send alerts to the specified endpoint we would use the following command:
+For example to run `MyFirstDataCheck` in parallel every minute, log exceptions to the console, and send alerts to the specified endpoint we would use the following command:
 ```bash
-python -m data_checks.do.run_check MyFirstDataCheck --error_logging --alerting --parallel --schedule "* * * * *"
+python -m data_checks.do.run_check MyFirstDataCheck --alerting --parallel --schedule "* * * * *"
 ```
 
 # Run Suites
@@ -26,18 +26,18 @@ To run suites, use the `data_checks` command:
 ```bash
 usage: python -m data_checks [-h] [--only ONLY] 
                              [--exclude {ConsistencySuite} [{ConsistencySuite} ...]]
-                             [--parallel] [--deploy] [--error_logging] [--alerting]
+                             [--parallel] [--deploy] [--disable_error_logging] [--alerting]
 ```
 The `data_checks` command runs all the suites specified in `SUITES_MODULE`. The command can be customized by passing in the following arguments:
 - `--only`: Only run the specified suite. If not specified, all suites will be run.
 - `--exclude`: Exclude the specified suites. If not specified, no suites will be excluded.
 - `--parallel`: Run suites in parallel. This will run each nested check in parallel and each nested rule in parallel. Before enabling see [[🛑 Warnings]]. If not specified, suites will be run sequentially.
 - `--deploy`: Creates database rows for suites, checks, and rules. Then deploys suites and creates a new rule execution row per execution. If not specified, no database rows will be created and will be run once.
-- `--error_logging`: Log errors to the console. This may duplicate some error logs in the database. If not specified, errors will only be stored in the database.
+- `--disable_exception_logging`: Disable exception logs to the console. Set this flag if you see superfluous logs.
 
-For example to run all suites in every minute, log errors to the console, and deploy the suites with we would use the following command:
+For example to run all suites in every minute, logs exceptions to the console, and deploy the suites with we would use the following command:
 ```bash
-python -m data_checks --error_logging --deploy
+python -m data_checks --deploy
 ```
 
 # Silencing Checks' Rules
