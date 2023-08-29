@@ -12,32 +12,151 @@ Then define methods that check the data and will be executed when the check is r
 from data_checks.classes.data_check import DataCheck
 
 class MyFirstDataCheck(DataCheck):
-    def setup(self):
-        """
-        Setup the check. Use this to load data, initialize models, etc.
-        """
-        super().setup() # DON'T FORGET TO CALL SUPER
-        self.content = "Apple"
-
     def rule_my_first_successful_rule(self, data="Hello World"):
         # Call functions to check the data
         assert data == "Hello World"
-        assert self.content == "Apple"
-        # Return nothing if the rule passes
+        # Return anything if the rule passes
     
     def rule_my_first_failed_rule(self):
         # Call functions to check the data
         # Throw an exception if the rule fails
-        assert False
+        assert False, "This rule failed"
 
     def my_first_helper_function(self):
         # This function will not be run as a rule
         raise Exception("This function will not be run as a rule")
 ```
 
-A rule is considered a failure when an exception is raised. Exceptions and tracebacks are stored in the database for failures. Successful rules should throw no exceptions and return nothing. Logs are for all runs. In the above example, the `setup(self)` method is used to initialize the check. This method is called before any rules are run. The `setup(self)` method is optional. If you do not need to initialize anything, you can omit it. If you do need to initialize anything like datasets, models, etc. make sure to call `super().setup()` before doing so.
+defines two rules: `rule_my_first_successful_rule` and `rule_my_first_failed_rule`. The `my_first_helper_function` function will not be run as a rule.
 
-In addition to these basic methods, you can also define these two additional methods:
+A rule is considered a failure when an exception is raised. Exceptions and tracebacks are stored in the database for failures. Successful rules should throw no exceptions and can return anything (this can be accessed in [Pre- and Post- Steps](#pre--and-post--steps)). Logs are stored for all runs. 
+
+# Pre- and Post- Steps
+Like unit tests, you can define a series of optional pre- and post- steps that are run for setup and teardown of a check and before and after each rule. These steps are useful for doing actions based off a check and/or rule and whether or not they succeed. These methods are:
+
+* `setup(self)`: This method is run before any rules are run. Use this method to load data, initialize models, etc. For example `self.df = pd.read_csv("data.csv")` sets a dataframe for all the rules to use. This method is run only once per check.
+* `before(self, context)`: This method is run before each rule.
+* `on_success(self, context)`: This method is run when a rule succeeds.
+* `on_failure(self, context)`: This method is run when a rule fails.
+* `after(self, context)`: This method is run after each rule. This runs regardless of success or failure of the rule.
+* `teardown(self)`: This method is run after all rules are run. Use this method to close connections, etc. This method is run only once per check.
+
+The `context` parameter is a dictionary that is passed between the four pre- and post- rule steps. You can access a few system defined keys by calling `context.get_sys(key)`. These keys are:
+* `context.get_sys("rule")`: The name of the rule being run
+* `context.get_sys("params")`: The parameters of the rule being run as a dictionary. For `rule_my_first_successful_rule` in the example above, `context.get_sys("params")` would return:
+    ```python
+    {
+        "args": (),
+        "kwargs": {"data": "Hello World"}
+    }
+    ``` 
+* If the rule succeeds, `context.get_sys("result")` (when called inside `on_success` and `after`) will contain the return value of the rule. If the rule fails, `context.get_sys("exception")` (when called inside `on_failure` and `after`) will return the exception that was raised.
+
+This context is shared between these four functions. Thus you can use it to pass information between these steps by setting and getting like you would a dictionary. For example:
+
+```python
+from data_checks.classes.data_check import DataCheck
+
+
+class MyFirstDataCheck(DataCheck):
+    def setup(self):
+        """
+        Setup the check. Use this to load data, initialize models, etc.
+        For example `self.df = pd.read_csv("data.csv")` sets a dataframe
+        for all the rules to use.
+        """
+        super().setup()  # DON'T FORGET TO CALL SUPER
+        print("Setup")
+        self.content = "Apple"
+
+    def before(self, context):
+        """
+        Run before each rule. If None, the rule will not be run
+        """
+        super().before(context)  # DON'T FORGET TO CALL SUPER
+        print("Running before each rule")
+        print(context.get_sys("rule"))  # Prints the name of the rule being run
+        print(context.get_sys("params"))  # Prints the parameters of the rule being run
+        context["favorite_fruit"] = ["Apple", "Banana", "Orange"]
+
+    def rule_my_first_successful_rule(self, data="Hello World"):
+        # Call functions to check the data
+        assert data == "Hello World"
+        assert self.content == "Apple"
+        # Return nothing if the rule passes
+        return "Big Success!"
+
+    def rule_my_first_failed_rule(self):
+        # Call functions to check the data
+        # Throw an exception if the rule fails
+        assert False, "This rule failed"
+
+    def on_success(self, context):
+        """
+        Called when a rule succeeds
+        """
+        super().on_success(context)  # DON'T FORGET TO CALL SUPER
+        print("Rule succeeded")
+        print(context.get_sys("result"))  # Prints "Big Success!"
+        print(context["favorite_fruit"])  # Prints ["Apple", "Banana", "Orange"]
+
+    def on_failure(self, context):
+        """
+        Called when a rule fails
+        """
+        super().on_failure(context)  # DON'T FORGET TO CALL SUPER
+        print("Rule failed")
+        print(context.get_sys("exception"))  # Prints the exception that was raised
+
+    def after(self, context):
+        """
+        Runs after each rule
+        """
+        super().after(context)  # DON'T FORGET TO CALL SUPER
+        print("Running after each rule")
+        print(context)
+
+    def teardown(self):
+        """
+        Teardown the check. Use this to close connections, etc.
+        """
+        super().teardown()  # DON'T FORGET TO CALL SUPER
+        print("Teardown")
+
+    def my_first_helper_function(self):
+        # This function will not be run as a rule
+        raise Exception("This function will not be run as a rule")
+```
+Running this check will print:
+```bash
+[1/1 checks] MyFirstDataCheck
+Setup
+	[1/2 Rules] rule_my_first_successful_rule
+Running before each rule
+rule_my_first_successful_rule
+{'args': (), 'kwargs': {}}
+		rule_my_first_successful_rule took 1.1920928955078125e-06 seconds
+Rule succeeded
+Big Success!
+['Apple', 'Banana', 'Orange']
+Running after each rule
+{'sys': {'rule': 'rule_my_first_successful_rule', 'params': {'args': (), 'kwargs': {}}, 'result': 'Big Success!'}, 'favorite_fruit': ['Apple', 'Banana', 'Orange']}
+	[2/2 Rules] rule_my_first_failed_rule
+Running before each rule
+rule_my_first_failed_rule
+{'args': (), 'kwargs': {}}
+This rule failed
+Rule failed
+DataCheckException(severity=1.0, exception=This rule failed, metadata={'rule': 'rule_my_first_failed_rule', 'params': {'args': (), 'kwargs': {}}})
+Running after each rule
+{'sys': {'rule': 'rule_my_first_failed_rule', 'params': {'args': (), 'kwargs': {}}, 'exception': DataCheckException()}, 'favorite_fruit': ['Apple', 'Banana', 'Orange']}
+Teardown
+```
+
+>❗IMPORTANT\
+> Make sure to call `super().setup()`, `super().before(context)`, `super().on_success(context)`, `super().on_failure(context)`, `super().after(context)`, and `super().teardown()` in your methods. Their omission may break the scheduling and alerting features of this library.
+
+In addition to these methods, you can also define these two additional methods:
 ```python
 from data_checks.classes.data_check import DataCheck
 
