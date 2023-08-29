@@ -66,7 +66,7 @@ class MyFirstDataCheck(DataCheck):
     ...
 
     def rule_my_first_failed_rule(self):
-        # This rule will always succeed
+        # This rule will now succeed
         assert True, "This rule now succeeds"
 
     ...
