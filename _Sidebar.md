@@ -16,6 +16,7 @@ Documentation
     * [More Advanced Checks][more_advanced_checks]
 * [[Advanced] Suites][suites]
     * [Data Suite][data_suite]
+    * [(BETA) Pre- and Post- Steps][suite_pre_and_post_steps]
     * [Defining Suites in `SUITES_MODULE`][defining_suites]
     * [Instantiating and Running Suites][instantiating_and_running_suites]
     * [More Advanced Suites][more_advanced_suites] 
@@ -48,6 +49,7 @@ Documentation
 [more_advanced_checks]: https://github.com/SuperiorityComplex/data_checks/wiki/Checks#more-advanced-checks
 [suites]: https://github.com/SuperiorityComplex/data_checks/wiki/%5BAdvanced%5D-Suites
 [data_suite]: https://github.com/SuperiorityComplex/data_checks/wiki/%5BAdvanced%5D-Suites#data-suite
+[suite_pre_and_post_steps]: https://github.com/SuperiorityComplex/data_checks/wiki/%5BAdvanced%5D-Suites#beta-pre--and-post--steps
 [defining_suites]: https://github.com/SuperiorityComplex/data_checks/wiki/%5BAdvanced%5D-Suites#defining-suites-in-suites_module
 [instantiating_and_running_suites]: https://github.com/SuperiorityComplex/data_checks/wiki/%5BAdvanced%5D-Suites#instantiating-and-running-suites
 [more_advanced_suites]: https://github.com/SuperiorityComplex/data_checks/wiki/%5BAdvanced%5D-Suites#more-advanced-suites
