@@ -184,7 +184,7 @@ This rule failed
 	[3/3 Rules] rule_my_first_failed_rule
 This rule failed
 ```
-A similar process applies for checks that are run within a suite (see [[Advanced] Suites]). Note that checks with arguments cannot be run from the command line.
+A similar process applies for checks that are run within a suite (see [[Advanced] Suites](https://github.com/SuperiorityComplex/data_checks/wiki/%5BAdvanced%5D-Suites)). Note that checks with arguments cannot be run from the command line.
 
 # More Advanced Checks
 If you have existing check classes, you can still subclass `DataCheck` and use the library in the same manner noted above. Make sure that your class does not accidentally override any of the methods in `Check` (see `data_checks/base/check.py`) 
