@@ -9,6 +9,7 @@ Documentation
     * [Data Suite Registry][proj_config_suite_registry]
 * [Checks][checks]
     * [Data Check][data_check]
+    * [Pre- and Post- Steps][pre_and_post_steps]
     * [Defining Checks in `CHECKS_MODULE`][defining_checks]
     * [Instantiating and Running Checks][instantiating_and_running_checks]
     * [Rules With Arguments][rules_with_arguments]
@@ -40,6 +41,7 @@ Documentation
 [proj_config_suite_registry]: https://github.com/SuperiorityComplex/data_checks/wiki/Project-Configuration#data-suite-registry
 [checks]: https://github.com/SuperiorityComplex/data_checks/wiki/Checks
 [data_check]: https://github.com/SuperiorityComplex/data_checks/wiki/Checks#data-check
+[pre_and_post_steps]: https://github.com/SuperiorityComplex/data_checks/wiki/Checks#pre--and-post--steps
 [defining_checks]: https://github.com/SuperiorityComplex/data_checks/wiki/Checks#defining-checks-in-checks_module
 [instantiating_and_running_checks]: https://github.com/SuperiorityComplex/data_checks/wiki/Checks#instantiating-and-running-checks
 [rules_with_arguments]: https://github.com/SuperiorityComplex/data_checks/wiki/Checks#rules-with-arguments
